@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Booking successful message for SERVICE-0001","Booking successful for SERVICE-0001 (Sample A) at 11:00",Pass,screenshots/T01-normal-input.png
+T02,Missing or empty input,"Required error below all 5 fields","Required error shown below all 5 fields",Pass,screenshots/T02-empty-input.png
+T03,Constraint violation,"Price must be above 0 error for price -100","Price must be above 0. Example: 306 error shown",Pass,screenshots/T03-constraint-violation.png
